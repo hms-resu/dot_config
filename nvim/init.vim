@@ -1,5 +1,5 @@
 set nu
-colorscheme koehler
+colorscheme habamax
 set noshowmode
 
 call plug#begin()
