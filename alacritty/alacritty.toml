@@ -1,8 +1,8 @@
 [window]
 dynamic_padding = true
 opacity = 1.0
-decorations = "none"
-padding = { x = 20, y = 10 }
+# decorations = "none"
+padding = { x = 10, y = 10 }
 
 [scrolling]
 history = 10000
